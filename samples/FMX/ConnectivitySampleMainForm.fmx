@@ -1,0 +1,31 @@
+object MainForm: TMainForm
+  Left = 0
+  Top = 0
+  Caption = 'Connectivity Sample'
+  ClientHeight = 300
+  ClientWidth = 400
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop, iPhone, iPad, Android, AndroidTablet]
+  object btnCheck: TButton
+    Align = Top
+    Height = 44
+    Margins.Left = 16
+    Margins.Top = 40
+    Margins.Right = 16
+    Margins.Bottom = 8
+    Text = 'Check Internet'
+    OnClick = btnCheckClick
+  end
+  object lblResult: TLabel
+    Align = Top
+    Height = 44
+    Margins.Left = 16
+    Margins.Top = 8
+    Margins.Right = 16
+    Margins.Bottom = 8
+    Text = '...'
+    TextSettings.HorzAlign = Center
+    TextSettings.Font.Size = 24
+  end
+end
