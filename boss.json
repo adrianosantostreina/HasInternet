@@ -1,0 +1,7 @@
+{
+  "name": "delphi-connectivity",
+  "description": "Lightweight Android/iOS/Windows connectivity check for Delphi FMX",
+  "version": "1.0.0",
+  "homepage": "https://github.com/Adriano-Santos/HasInternet",
+  "main_src": "src/"
+}
